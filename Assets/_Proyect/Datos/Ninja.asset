@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DatosPersonaje
   tipo: 2
   aguantaContra: 0
-  vida: 100
+  vida: 75
   ataque: 15
   aguante: 15
   velocidadMovimiento: 0.04

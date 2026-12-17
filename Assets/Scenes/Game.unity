@@ -4111,6 +4111,101 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &897568905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332680334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 332680337}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: "Monta\xF1a"
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 332680337}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &897568906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332680334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 332680337}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: "Monta\xF1a"
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 332680337}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &897568907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332680334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 332680337}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: "Monta\xF1a"
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 332680337}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &897568908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332680334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 332680337}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: "Monta\xF1a"
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 332680337}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &897568909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332680334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 332680337}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: "Monta\xF1a"
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 332680337}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!114 &900000100 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8005906840505159594, guid: 51d9f952bc428764981c492cd2d3155d, type: 3}
@@ -4199,17 +4294,17 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 332680334}
+  m_GameObject: {fileID: 12565921}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 332680337}
+  mObserverBehaviour: {fileID: 12565924}
   mHiddenRoot: {fileID: 0}
-  mTargetName: "Monta\xF1a"
+  mTargetName: PisoCristal
   mDatasetName: 
-  mCastedBehaviour: {fileID: 332680337}
+  mCastedBehaviour: {fileID: 12565924}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
 --- !u!114 &900000108
@@ -4218,17 +4313,17 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 332680334}
+  m_GameObject: {fileID: 12565921}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 332680337}
+  mObserverBehaviour: {fileID: 12565924}
   mHiddenRoot: {fileID: 0}
-  mTargetName: "Monta\xF1a"
+  mTargetName: PisoCristal
   mDatasetName: 
-  mCastedBehaviour: {fileID: 332680337}
+  mCastedBehaviour: {fileID: 12565924}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
 --- !u!114 &900000109
@@ -4237,17 +4332,17 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 823990761}
+  m_GameObject: {fileID: 12565921}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 823990764}
+  mObserverBehaviour: {fileID: 12565924}
   mHiddenRoot: {fileID: 0}
-  mTargetName: cascada
+  mTargetName: PisoCristal
   mDatasetName: 
-  mCastedBehaviour: {fileID: 823990764}
+  mCastedBehaviour: {fileID: 12565924}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
 --- !u!114 &900000110
@@ -4256,17 +4351,36 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 823990761}
+  m_GameObject: {fileID: 12565921}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 823990764}
+  mObserverBehaviour: {fileID: 12565924}
   mHiddenRoot: {fileID: 0}
-  mTargetName: cascada
+  mTargetName: PisoCristal
   mDatasetName: 
-  mCastedBehaviour: {fileID: 823990764}
+  mCastedBehaviour: {fileID: 12565924}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &900000111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12565921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 12565924}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: PisoCristal
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 12565924}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
 --- !u!1 &944492414
@@ -4728,14 +4842,14 @@ MonoBehaviour:
   monedas: {fileID: 1031769546}
   bala: {fileID: 6968492156217073879, guid: aec0626b54bb8cf4088996bd56b70958, type: 3}
   textoBalas: {fileID: 641369558}
-  danio: 20
-  danioEspalda: 25
-  velocidadBala: 30
+  danio: 50
+  danioEspalda: 50
+  velocidadBala: 100
   distanciaMaxima: 1000
-  puntosPorImpacto: 10
-  capacidad: 8
-  tiempoRecarga: 1.5
-  tiempoEntreDisparos: 0.25
+  puntosPorImpacto: 80
+  capacidad: 16
+  tiempoRecarga: 2
+  tiempoEntreDisparos: 0.5
 --- !u!114 &1031769546
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4752,7 +4866,7 @@ MonoBehaviour:
   manager: {fileID: 123409948}
   textoMonedas: {fileID: 1552771819}
   textoPuntos: {fileID: 592899961}
-  monedasPorNivel: 100
+  monedasPorNivel: 200
   monedasPorTiempo: 5
   cadaSegundos: 3
   puntosPorEnemigo: 50
@@ -5638,6 +5752,82 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1183090986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823990761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 823990764}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: cascada
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 823990764}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &1183090987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823990761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 823990764}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: cascada
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 823990764}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &1183090988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823990761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 823990764}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: cascada
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 823990764}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &1183090989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823990761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 823990764}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: cascada
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 823990764}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1 &1195323883
 GameObject:
   m_ObjectHideFlags: 0
@@ -9538,25 +9728,6 @@ MonoBehaviour:
   mCastedBehaviour: {fileID: 812389047}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
---- !u!114 &1959683313
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 812389044}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 812389047}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: fogata
-  mDatasetName: 
-  mCastedBehaviour: {fileID: 812389047}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!1 &1973877739
 GameObject:
   m_ObjectHideFlags: 0
@@ -10307,10 +10478,16 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 797773663868064006, guid: ba77d07d11651ee408dd216fc6ed9841, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 900000110}
+      addedObject: {fileID: 1183090989}
     - targetCorrespondingSourceObject: {fileID: 797773663868064006, guid: ba77d07d11651ee408dd216fc6ed9841, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 900000109}
+      addedObject: {fileID: 1183090988}
+    - targetCorrespondingSourceObject: {fileID: 797773663868064006, guid: ba77d07d11651ee408dd216fc6ed9841, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1183090987}
+    - targetCorrespondingSourceObject: {fileID: 797773663868064006, guid: ba77d07d11651ee408dd216fc6ed9841, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1183090986}
   m_SourcePrefab: {fileID: 100100000, guid: ba77d07d11651ee408dd216fc6ed9841, type: 3}
 --- !u!1001 &1206768015736257329
 PrefabInstance:
@@ -10390,10 +10567,19 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1058749801036585200, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 900000108}
+      addedObject: {fileID: 897568909}
     - targetCorrespondingSourceObject: {fileID: 1058749801036585200, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 900000107}
+      addedObject: {fileID: 897568908}
+    - targetCorrespondingSourceObject: {fileID: 1058749801036585200, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 897568907}
+    - targetCorrespondingSourceObject: {fileID: 1058749801036585200, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 897568906}
+    - targetCorrespondingSourceObject: {fileID: 1058749801036585200, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 897568905}
   m_SourcePrefab: {fileID: 100100000, guid: 83fff731e3df1c3408724e89243239cd, type: 3}
 --- !u!1001 &1961213110293927505
 PrefabInstance:
@@ -10471,6 +10657,21 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 77740052}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900000111}
+    - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900000110}
+    - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900000109}
+    - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900000108}
+    - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900000107}
     - targetCorrespondingSourceObject: {fileID: 769709467958021696, guid: 08f0c85bdef3e1f4983cb19f1aaebc19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 900000106}
@@ -10554,9 +10755,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1634756081}
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 982305845223301286, guid: 51d9f952bc428764981c492cd2d3155d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1959683313}
     - targetCorrespondingSourceObject: {fileID: 982305845223301286, guid: 51d9f952bc428764981c492cd2d3155d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1959683312}

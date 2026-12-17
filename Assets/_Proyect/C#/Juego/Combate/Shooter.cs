@@ -9,14 +9,14 @@ public class Shooter : MonoBehaviour
     public GameObject bala;
     public Text textoBalas;
 
-    public float danio = 20f;
-    public float danioEspalda = 25f;
-    public float velocidadBala = 30f;
-    public float distanciaMaxima = 1000f;
-    public int puntosPorImpacto = 10;
-    public int capacidad = 8;
-    public float tiempoRecarga = 1.5f;
-    public float tiempoEntreDisparos = 0.25f;
+    public float danio;
+    public float danioEspalda;
+    public float velocidadBala;
+    public float distanciaMaxima;
+    public int puntosPorImpacto;
+    public int capacidad;
+    public float tiempoRecarga;
+    public float tiempoEntreDisparos;
 
     private int balas;
     private bool recargando = false;

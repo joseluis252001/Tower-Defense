@@ -120,7 +120,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Horda
   nombre: "MONTA\xD1A"
   rondas:
-  - duracion: 60
+  - duracion: 20
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
       cantidad: 5
@@ -128,20 +128,20 @@ MonoBehaviour:
       cantidad: 2
     - enemigo: {fileID: 1342327577899557960, guid: 01a44f67fbffe924484713a15925d151, type: 3}
       cantidad: 1
-  - duracion: 50
+  - duracion: 20
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 9
+      cantidad: 5
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
-      cantidad: 7
+      cantidad: 3
     - enemigo: {fileID: 1342327577899557960, guid: 01a44f67fbffe924484713a15925d151, type: 3}
       cantidad: 3
-  - duracion: 40
+  - duracion: 20
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 12
+      cantidad: 5
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
-      cantidad: 9
+      cantidad: 5
     - enemigo: {fileID: 1342327577899557960, guid: 01a44f67fbffe924484713a15925d151, type: 3}
       cantidad: 5
   radioAparicion: 0.08

@@ -120,22 +120,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Horda
   nombre: CRISTALES
   rondas:
-  - duracion: 30
+  - duracion: 10
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 10
+      cantidad: 6
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
-      cantidad: 5
+      cantidad: 2
     - enemigo: {fileID: 1342327577899557960, guid: 01a44f67fbffe924484713a15925d151, type: 3}
       cantidad: 1
-  - duracion: 40
+  - duracion: 10
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 30
+      cantidad: 6
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
-      cantidad: 20
+      cantidad: 3
     - enemigo: {fileID: 1342327577899557960, guid: 01a44f67fbffe924484713a15925d151, type: 3}
-      cantidad: 15
+      cantidad: 3
   radioAparicion: 0.08
 --- !u!1001 &1168916682410043459
 PrefabInstance:

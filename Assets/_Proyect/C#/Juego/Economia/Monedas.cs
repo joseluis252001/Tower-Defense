@@ -8,10 +8,10 @@ public class Monedas : MonoBehaviour
     public Text textoMonedas;
     public Text textoPuntos;
 
-    public int monedasPorNivel = 100;
-    public int monedasPorTiempo = 5;
-    public float cadaSegundos = 3f;
-    public int puntosPorEnemigo = 50;
+    public int monedasPorNivel;
+    public int monedasPorTiempo;
+    public float cadaSegundos;
+    public int puntosPorEnemigo;
 
     private int monedas;
     private int puntos;

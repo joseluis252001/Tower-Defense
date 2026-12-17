@@ -120,22 +120,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Horda
   nombre: CASCADA
   rondas:
-  - duracion: 60
+  - duracion: 20
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 5
-    - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
       cantidad: 3
-  - duracion: 50
-    grupos:
-    - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 7
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
-      cantidad: 5
-  - duracion: 40
+      cantidad: 1
+  - duracion: 20
     grupos:
     - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
-      cantidad: 9
+      cantidad: 5
+    - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
+      cantidad: 2
+  - duracion: 20
+    grupos:
+    - enemigo: {fileID: -5645203133020319667, guid: 4c8ab398c24a82f44a513bfade1b80d6, type: 3}
+      cantidad: 5
     - enemigo: {fileID: 7880919471401022377, guid: 6f110f3fc2265774792d37c8f073ee4c, type: 3}
       cantidad: 5
   radioAparicion: 0.08
